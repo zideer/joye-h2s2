@@ -115,7 +115,7 @@ const newFriendFeature = () => {
             <div><span>擅长</span><p>把“长大”问成具体的事：分水岭是多宽的坎、高三有多吓人、妈妈的手为什么最大；问题本一册不够，写到了第十册。</p></div>
             <div><span>还在练习</span><p>把“已”和“己”分清、把两轮自行车骑直，以及接受“姐姐的高三要比他多上一整个晚自习”这件事。</p></div>
           </div>
-          <a class="text-link" href="#/stories/22">读《母亲节》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/22">读《六张准考证》 ${icon('arrowRight')}</a>
         </div>
       </div>
     </section>
@@ -297,7 +297,7 @@ const twoWorlds = () => `
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>
           <h3>两个学生，一个二月</h3>
           <p>姐姐进高二下学期，弟弟进二年级下学期。他问“分水岭是不是真的坎”，他给“已”和“己”画分界线，他学会骑两轮自行车后每骑一圈就喊“姐姐看”。</p>
-          <a class="text-link" href="#/stories/22">读《母亲节》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/22">读《六张准考证》 ${icon('arrowRight')}</a>
         </div>
       </article>
       <article class="world-card">
@@ -308,7 +308,7 @@ const twoWorlds = () => `
           <span class="tag" style="--tag-color:#5F7A57;--tag-soft:#EDF2E8">在学校</span>
           <h3>一扇画出来的窗，一座修出来的桥</h3>
           <p>同桌沈可把她画了一年的桥做成了模型，报纸卷桥墩，竹签搭桁架，四月送进市赛。而走廊尽头的（4）班，知夏的草稿纸角落永远有一扇窗——窗画好了，家就到了；桥合龙了，路才开始。</p>
-          <a class="text-link" href="#/stories/18">读《桥去参赛》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/18">读《桥进城》 ${icon('arrowRight')}</a>
         </div>
       </article>
     </div>
